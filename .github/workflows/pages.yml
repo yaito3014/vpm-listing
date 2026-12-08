@@ -3,9 +3,6 @@ name: Publish listing
 on:
   push:
     branches: [main]
-  schedule:
-    # Picks up releases even when a package repository could not send the dispatch.
-    - cron: '17 */6 * * *'
   workflow_dispatch:
   repository_dispatch:
     types: [package-released]
